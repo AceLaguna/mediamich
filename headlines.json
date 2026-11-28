@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28T07:41:19+00:00",
+ "generated": "2026-11-28T19:57:10+00:00",
  "count": 30,
  "headlines": [
   {
@@ -40,6 +40,12 @@
   },
   {
    "outlet": "BridgeDetroit",
+   "title": "Detroit school board weighs $4.4M mentoring expansion with community violence intervention groups",
+   "link": "https://www.bridgedetroit.com/detroit-school-board-weighs-4-4m-mentoring-expansion-with-community-violence-intervention-groups/",
+   "published": "Sat, 28 Nov 2026 11:00:00 +0000"
+  },
+  {
+   "outlet": "BridgeDetroit",
    "title": "Detroit school district opens office to handle parent complaints and mediate school conflicts",
    "link": "https://www.bridgedetroit.com/detroit-school-district-opens-office-to-handle-parent-complaints-and-mediate-school-conflicts/",
    "published": "Thu, 26 Nov 2026 11:00:00 +0000"
@@ -51,10 +57,10 @@
    "published": "Wed, 25 Nov 2026 11:00:00 +0000"
   },
   {
-   "outlet": "BridgeDetroit",
-   "title": "Holiday shopping? Here’s where to find the deals in Detroit",
-   "link": "https://www.bridgedetroit.com/holiday-shopping-heres-where-to-find-the-deals-in-detroit/",
-   "published": "Wed, 25 Nov 2026 11:00:00 +0000"
+   "outlet": "Great Lakes Echo",
+   "title": "Michigan to look for geologic hydrogen underground",
+   "link": "https://greatlakesecho.org/2026/11/28/michigan-to-look-for-geologic-hydrogen-underground/",
+   "published": "Sat, 28 Nov 2026 12:47:00 +0000"
   },
   {
    "outlet": "Great Lakes Echo",
@@ -69,10 +75,16 @@
    "published": "Thu, 26 Nov 2026 12:44:00 +0000"
   },
   {
-   "outlet": "Great Lakes Echo",
-   "title": "What’s all the buzz about yellowjackets this fall?",
-   "link": "https://greatlakesecho.org/2026/11/25/whats-all-the-buzz-about-yellowjackets-this-fall/",
-   "published": "Thu, 26 Nov 2026 01:42:00 +0000"
+   "outlet": "Michigan Advance",
+   "title": "Native lawmaker helps Native candidate make history",
+   "link": "https://michiganadvance.com/2026/11/28/native-lawmaker-helps-native-candidate-make-history/",
+   "published": "Sat, 28 Nov 2026 14:00:20 +0000"
+  },
+  {
+   "outlet": "Michigan Advance",
+   "title": "Reproductive health providers say workforce shortage worsened by abortion bans",
+   "link": "https://michiganadvance.com/2026/11/28/repub/reproductive-health-providers-say-workforce-shortage-worsened-by-abortion-bans/",
+   "published": "Sat, 28 Nov 2026 11:00:57 +0000"
   },
   {
    "outlet": "Michigan Advance",
@@ -81,34 +93,22 @@
    "published": "Fri, 27 Nov 2026 12:00:16 +0000"
   },
   {
-   "outlet": "Michigan Advance",
-   "title": "Lawmakers are reaching across the aisle for Michigan’s trails system",
-   "link": "https://michiganadvance.com/2026/11/27/lawmakers-are-reaching-across-the-aisle-for-michigans-trails-system/",
-   "published": "Fri, 27 Nov 2026 11:00:00 +0000"
-  },
-  {
-   "outlet": "Michigan Advance",
-   "title": "Communities to weigh in on proposed solar farm in northern Michigan",
-   "link": "https://michiganadvance.com/2026/11/26/communities-to-weigh-in-on-proposed-solar-farm-in-northern-michigan/",
-   "published": "Thu, 26 Nov 2026 19:00:56 +0000"
+   "outlet": "MLive",
+   "title": "Michigan State football live updates and chat for today vs. Rutgers",
+   "link": "https://www.mlive.com/spartans/football/2026/11/michigan-state-football-live-updates-and-chat-for-today-vs-rutgers.html",
+   "published": "Sat, 28 Nov 2026 19:45:00 +0000"
   },
   {
    "outlet": "MLive",
-   "title": "ICE arrested him days after a $1 million lottery win. Can he keep the money?",
-   "link": "https://www.mlive.com/news/2026/11/he-won-1-million-then-ice-arrested-him-can-he-keep-the-lottery-money.html",
-   "published": "Sat, 28 Nov 2026 07:30:00 +0000"
+   "title": "Michigan State upgrades key players to available for season finale",
+   "link": "https://www.mlive.com/spartans/football/2026/11/michigan-state-upgrades-key-players-to-available-for-season-finale.html",
+   "published": "Sat, 28 Nov 2026 19:30:52 +0000"
   },
   {
    "outlet": "MLive",
-   "title": "Casinos like Chumba: 5 picks our team is backing this long weekend",
-   "link": "https://www.mlive.com/sweepstakes-casinos/2026/11/casinos-like-chumba-5-picks-our-team-is-backing-this-long-weekend.html",
-   "published": "Sat, 28 Nov 2026 07:02:00 +0000"
-  },
-  {
-   "outlet": "MLive",
-   "title": "Call Woody Hayes’ old phone number and you’ll still hear the OSU legend",
-   "link": "https://www.mlive.com/sports/2026/11/woody-hayes-died-in-1987-but-you-can-still-call-him-heres-what-happens.html",
-   "published": "Sat, 28 Nov 2026 07:00:00 +0000"
+   "title": "Frankenmuth vs. Grand Rapids West Catholic: Watch Michigan high school football state final live from Ford Field",
+   "link": "https://www.mlive.com/tv/2026/11/frankenmuth-vs-grand-rapids-west-catholic-watch-michigan-high-school-football-state-final-live-from-ford-field.html",
+   "published": "Sat, 28 Nov 2026 19:24:14 +0000"
   },
   {
    "outlet": "Outlier Media",
@@ -166,6 +166,12 @@
   },
   {
    "outlet": "Michigan Public (WUOM 91.7)",
+   "title": "Small business Saturday trend has big benefits for Michigan economy, group says",
+   "link": "https://www.michiganpublic.org/economy/2026-11-28/small-business-saturday-trend-has-big-benefits-for-michigan-economy-group-says",
+   "published": "Sat, 28 Nov 2026 11:00:00 GMT"
+  },
+  {
+   "outlet": "Michigan Public (WUOM 91.7)",
    "title": "Auchter's Art: By any means necessary",
    "link": "https://www.michiganpublic.org/opinion/2026-11-27/auchters-art-by-any-means-necessary",
    "published": "Sat, 28 Nov 2026 03:04:05 GMT"
@@ -175,12 +181,6 @@
    "title": "TWTS: Odds, ends, and other linguistic leftovers",
    "link": "https://www.michiganpublic.org/podcast/thats-what-they-say/2026-11-27/twts-odds-ends-and-other-linguistic-leftovers",
    "published": "Fri, 27 Nov 2026 21:45:00 GMT"
-  },
-  {
-   "outlet": "Michigan Public (WUOM 91.7)",
-   "title": "Michigan state parks offer outdoor alternative to Black Friday craze",
-   "link": "https://www.michiganpublic.org/environment-climate-change/2026-11-27/michigan-state-parks-offer-outdoor-alternative-to-black-friday-craze",
-   "published": "Fri, 27 Nov 2026 11:00:00 GMT"
   }
  ]
 }
