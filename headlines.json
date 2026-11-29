@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28T19:57:10+00:00",
+ "generated": "2026-11-29T07:18:15+00:00",
  "count": 30,
  "headlines": [
   {
@@ -58,6 +58,12 @@
   },
   {
    "outlet": "Great Lakes Echo",
+   "title": "Grants help communities stretch budgets by approving renewable energy projects",
+   "link": "https://greatlakesecho.org/2026/11/28/grants-help-communities-stretch-budgets-by-approving-renewable-energy-projects/",
+   "published": "Sun, 29 Nov 2026 00:47:00 +0000"
+  },
+  {
+   "outlet": "Great Lakes Echo",
    "title": "Michigan to look for geologic hydrogen underground",
    "link": "https://greatlakesecho.org/2026/11/28/michigan-to-look-for-geologic-hydrogen-underground/",
    "published": "Sat, 28 Nov 2026 12:47:00 +0000"
@@ -67,12 +73,6 @@
    "title": "Great Lakes books for winter gifts, reading",
    "link": "https://greatlakesecho.org/2026/11/27/great-lakes-books-for-winter-gifts-reading/",
    "published": "Fri, 27 Nov 2026 12:00:00 +0000"
-  },
-  {
-   "outlet": "Great Lakes Echo",
-   "title": "Michigan DNR considers lifting bear hunting ban on Bois Blanc Island",
-   "link": "https://greatlakesecho.org/2026/11/26/michigan-dnr-considers-lifting-bear-hunting-ban-on-bois-blanc-island/",
-   "published": "Thu, 26 Nov 2026 12:44:00 +0000"
   },
   {
    "outlet": "Michigan Advance",
@@ -94,21 +94,21 @@
   },
   {
    "outlet": "MLive",
-   "title": "Michigan State football live updates and chat for today vs. Rutgers",
-   "link": "https://www.mlive.com/spartans/football/2026/11/michigan-state-football-live-updates-and-chat-for-today-vs-rutgers.html",
-   "published": "Sat, 28 Nov 2026 19:45:00 +0000"
+   "title": "2 American Airlines planes clip wings while taxiing for takeoff in Washington",
+   "link": "https://www.mlive.com/news/2026/11/2-american-airlines-planes-were-ready-for-takeoff-when-their-wings-collided.html",
+   "published": "Sun, 29 Nov 2026 07:00:00 +0000"
   },
   {
    "outlet": "MLive",
-   "title": "Michigan State upgrades key players to available for season finale",
-   "link": "https://www.mlive.com/spartans/football/2026/11/michigan-state-upgrades-key-players-to-available-for-season-finale.html",
-   "published": "Sat, 28 Nov 2026 19:30:52 +0000"
+   "title": "Sillybandz fans thought the nostalgic bracelet brand was closing. It was a joke",
+   "link": "https://www.mlive.com/news/2026/11/sillybandz-said-goodbye-on-black-friday-hours-later-fans-learned-the-truth.html",
+   "published": "Sun, 29 Nov 2026 06:30:00 +0000"
   },
   {
    "outlet": "MLive",
-   "title": "Frankenmuth vs. Grand Rapids West Catholic: Watch Michigan high school football state final live from Ford Field",
-   "link": "https://www.mlive.com/tv/2026/11/frankenmuth-vs-grand-rapids-west-catholic-watch-michigan-high-school-football-state-final-live-from-ford-field.html",
-   "published": "Sat, 28 Nov 2026 19:24:14 +0000"
+   "title": "Arkansas mayor faces backlash after waving Confederate flag at Arkansas football game",
+   "link": "https://www.mlive.com/news/2026/11/mayor-waves-confederate-flag-at-high-school-football-game-drawing-criticism.html",
+   "published": "Sun, 29 Nov 2026 06:00:00 +0000"
   },
   {
    "outlet": "Outlier Media",
@@ -166,6 +166,12 @@
   },
   {
    "outlet": "Michigan Public (WUOM 91.7)",
+   "title": "No. 25 Ohio State routs Michigan 45-0 as Jeremiah Smith sets Big Ten touchdown record",
+   "link": "https://www.michiganpublic.org/sports/2026-11-28/no-25-ohio-state-routs-michigan-45-0-as-jeremiah-smith-sets-big-ten-touchdown-record",
+   "published": "Sat, 28 Nov 2026 23:32:02 GMT"
+  },
+  {
+   "outlet": "Michigan Public (WUOM 91.7)",
    "title": "Small business Saturday trend has big benefits for Michigan economy, group says",
    "link": "https://www.michiganpublic.org/economy/2026-11-28/small-business-saturday-trend-has-big-benefits-for-michigan-economy-group-says",
    "published": "Sat, 28 Nov 2026 11:00:00 GMT"
@@ -175,12 +181,6 @@
    "title": "Auchter's Art: By any means necessary",
    "link": "https://www.michiganpublic.org/opinion/2026-11-27/auchters-art-by-any-means-necessary",
    "published": "Sat, 28 Nov 2026 03:04:05 GMT"
-  },
-  {
-   "outlet": "Michigan Public (WUOM 91.7)",
-   "title": "TWTS: Odds, ends, and other linguistic leftovers",
-   "link": "https://www.michiganpublic.org/podcast/thats-what-they-say/2026-11-27/twts-odds-ends-and-other-linguistic-leftovers",
-   "published": "Fri, 27 Nov 2026 21:45:00 GMT"
   }
  ]
 }
