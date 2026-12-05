@@ -1,7 +1,13 @@
 {
- "generated": "2026-12-05T07:38:01+00:00",
+ "generated": "2026-12-05T20:24:40+00:00",
  "count": 30,
  "headlines": [
+  {
+   "outlet": "Lansing City Pulse",
+   "title": "Mini pastries make a perfect appetizer for a large meal",
+   "link": "https://lansingcitypulse.com/mini-pastries-make-a-perfect-appetizer-for-a-large-meal/",
+   "published": "Sat, 05 Dec 2026 09:11:00 +0000"
+  },
   {
    "outlet": "Lansing City Pulse",
    "title": "Miles, Potter Park Zoo’s otter, has died",
@@ -15,16 +21,10 @@
    "published": "Wed, 02 Dec 2026 22:54:09 +0000"
   },
   {
-   "outlet": "Lansing City Pulse",
-   "title": "Audio Air Force, ‘Miracle on 34th Street’",
-   "link": "https://lansingcitypulse.com/audio-air-force-miracle-on-34th-street-lansing-mi-december-2026/",
-   "published": "Wed, 02 Dec 2026 22:51:58 +0000"
-  },
-  {
    "outlet": "Bridge Michigan",
    "title": "Book raises pro-Palestinian, free speech issues as new U-M president begins",
    "link": "https://bridgemi.com/michigan-education-watch/book-raises-pro-palestinian-free-speech-issues-as-new-u-m-president-begins/",
-   "published": "Fri, 04 Dec 2026 22:56:13 +0000"
+   "published": "Sat, 05 Dec 2026 12:34:24 +0000"
   },
   {
    "outlet": "Bridge Michigan",
@@ -40,6 +40,12 @@
   },
   {
    "outlet": "BridgeDetroit",
+   "title": "AI is writing police reports, but studies find it doesn’t save time and can introduce errors even when officers review them",
+   "link": "https://www.bridgedetroit.com/ai-police-report-writing-problems/",
+   "published": "Sat, 05 Dec 2026 11:00:00 +0000"
+  },
+  {
+   "outlet": "BridgeDetroit",
    "title": "President and CEO of The Children’s Center of Wayne County explains how the agency helps the community | American Black Journal",
    "link": "https://www.bridgedetroit.com/president-and-ceo-of-the-childrens-center-of-wayne-county-explains-how-the-agency-helps-the-community-american-black-journal/",
    "published": "Fri, 04 Dec 2026 17:54:57 +0000"
@@ -51,10 +57,10 @@
    "published": "Fri, 04 Dec 2026 11:00:00 +0000"
   },
   {
-   "outlet": "BridgeDetroit",
-   "title": "DPSCD, city of Detroit to partner on providing resources for unhoused families",
-   "link": "https://www.bridgedetroit.com/dpscd-city-of-detroit-to-partner-on-providing-resources-for-unhoused-families/",
-   "published": "Thu, 03 Dec 2026 11:00:00 +0000"
+   "outlet": "Great Lakes Echo",
+   "title": "Maritime ports are a growing sector of Michigan’s economy",
+   "link": "https://greatlakesecho.org/2026/12/05/maritime-ports-are-a-growing-sector-of-michigans-economy/",
+   "published": "Sat, 05 Dec 2026 11:39:00 +0000"
   },
   {
    "outlet": "Great Lakes Echo",
@@ -69,46 +75,40 @@
    "published": "Thu, 03 Dec 2026 11:25:00 +0000"
   },
   {
-   "outlet": "Great Lakes Echo",
-   "title": "Droughts put the Upper Peninsula at wildfire risk as a potential dry winter looms",
-   "link": "https://greatlakesecho.org/2026/12/02/droughts-put-the-upper-peninsula-at-wildfire-risk-as-a-potential-dry-winter-looms/",
-   "published": "Thu, 03 Dec 2026 01:31:00 +0000"
+   "outlet": "Michigan Advance",
+   "title": "Google data center developer eyes Augusta Township for another project",
+   "link": "https://michiganadvance.com/2026/12/05/google-data-center-developer-eyes-augusta-township-for-another-project/",
+   "published": "Sat, 05 Dec 2026 19:00:05 +0000"
   },
   {
    "outlet": "Michigan Advance",
-   "title": "Democrats’ midterm victories in red places seen by some as rejection of polarization",
-   "link": "https://michiganadvance.com/2026/12/04/repub/democrats-midterm-victories-in-red-places-seen-by-some-as-rejection-of-polarization/",
-   "published": "Fri, 04 Dec 2026 21:57:53 +0000"
+   "title": "ACLU of MI intervenes in religious group lawsuits challenging Michigan’s anti-discrimination law",
+   "link": "https://michiganadvance.com/2026/12/05/aclu-of-mi-intervenes-in-religious-group-lawsuits-challenging-michigans-anti-discrimination-law/",
+   "published": "Sat, 05 Dec 2026 15:00:21 +0000"
   },
   {
    "outlet": "Michigan Advance",
-   "title": "Dingell introduces Federal Data Center Bill of Rights Act following public input",
-   "link": "https://michiganadvance.com/2026/12/04/dingell-introduces-federal-data-center-bill-of-rights-act-following-public-input/",
-   "published": "Fri, 04 Dec 2026 19:19:13 +0000"
-  },
-  {
-   "outlet": "Michigan Advance",
-   "title": "Jobs shed nationwide last month, government report shows",
-   "link": "https://michiganadvance.com/2026/12/04/repub/jobs-shed-nationwide-last-month-government-report-shows/",
-   "published": "Fri, 04 Dec 2026 19:12:30 +0000"
+   "title": "After heated public meetings, big solar developers in northern Michigan to seek state approval",
+   "link": "https://michiganadvance.com/2026/12/05/after-heated-public-meetings-big-solar-developers-in-northern-michigan-to-seek-state-approval/",
+   "published": "Sat, 05 Dec 2026 13:00:13 +0000"
   },
   {
    "outlet": "MLive",
-   "title": "5 candidates who could replace Aikman on 'Monday Night Football'",
-   "link": "https://www.mlive.com/sports/2026/12/who-could-succeed-troy-aikman-on-monday-night-football.html",
-   "published": "Sat, 05 Dec 2026 07:00:00 +0000"
+   "title": "Country music marriages in 2026: These stars got hitched this year",
+   "link": "https://www.mlive.com/life/2026/12/country-music-marriages-in-2026-these-stars-got-hitched-this-year.html",
+   "published": "Sat, 05 Dec 2026 20:00:00 +0000"
   },
   {
    "outlet": "MLive",
-   "title": "Country music star’s frightening heart condition: ‘Something’s not right’",
-   "link": "https://www.mlive.com/life/2026/12/country-music-stars-frightening-heart-condition-somethings-not-right.html",
-   "published": "Sat, 05 Dec 2026 06:30:00 +0000"
+   "title": "41-year-old home invasion suspect tased and arrested near Coldwater, police say",
+   "link": "https://www.mlive.com/news/2026/12/41-year-old-home-invasion-suspect-tased-and-arrested-near-coldwater-police-say.html",
+   "published": "Sat, 05 Dec 2026 19:33:54 +0000"
   },
   {
    "outlet": "MLive",
-   "title": "Bay City sports roundup: It all begins with one as new coach gets first win",
-   "link": "https://www.mlive.com/highschoolsports/2026/12/bay-city-sports-roundup-it-all-begins-with-one-as-new-coach-gets-first-win.html",
-   "published": "Sat, 05 Dec 2026 06:01:13 +0000"
+   "title": "Michigan attorney general urges court to toss DTE, Consumers ‘money out of politics’ lawsuit",
+   "link": "https://www.mlive.com/politics/2026/12/michigan-attorney-general-urges-court-to-toss-dte-consumers-money-out-of-politics-lawsuit.html",
+   "published": "Sat, 05 Dec 2026 19:23:16 +0000"
   },
   {
    "outlet": "Outlier Media",
@@ -148,6 +148,12 @@
   },
   {
    "outlet": "The 'Gander Newsroom",
+   "title": "What locals wish you knew before moving to Michigan",
+   "link": "https://gandernewsroom.com/local/culture/moving-to-michigan/",
+   "published": "Sat, 05 Dec 2026 12:00:00 +0000"
+  },
+  {
+   "outlet": "The 'Gander Newsroom",
    "title": "How to harvest Christmas trees in Michigan’s national forests for only $5",
    "link": "https://gandernewsroom.com/local/things-to-do/christmas-trees-in-michigan/",
    "published": "Fri, 04 Dec 2026 22:03:40 +0000"
@@ -157,12 +163,6 @@
    "title": "Where people are moving to escape Ann Arbor’s rising costs",
    "link": "https://gandernewsroom.com/local/culture/ann-arbors-costs/",
    "published": "Fri, 04 Dec 2026 18:33:15 +0000"
-  },
-  {
-   "outlet": "The 'Gander Newsroom",
-   "title": "What to know about Michigan’s most walkable city, Hamtramck",
-   "link": "https://gandernewsroom.com/local/culture/hamtramck/",
-   "published": "Thu, 03 Dec 2026 17:39:23 +0000"
   },
   {
    "outlet": "Michigan Public (WUOM 91.7)",
