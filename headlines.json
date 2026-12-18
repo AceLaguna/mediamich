@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T22:00:04+00:00",
+ "generated": "2026-12-18T05:12:46+00:00",
  "count": 30,
  "headlines": [
   {
@@ -22,6 +22,12 @@
   },
   {
    "outlet": "Bridge Michigan",
+   "title": "Bridge asked. You voted. Here’s Michigan’s ultimate holiday playlist",
+   "link": "https://bridgemi.com/quality-life/bridge-asked-you-voted-heres-michigans-ultimate-holiday-playlist/",
+   "published": "Thu, 17 Dec 2026 22:32:01 +0000"
+  },
+  {
+   "outlet": "Bridge Michigan",
    "title": "Michigan denies Consumers’ plan to sell 13 dams to a private equity firm",
    "link": "https://bridgemi.com/outdoors-life/michigan-denies-consumers-plan-to-sell-13-dams-to-a-private-equity-firm/",
    "published": "Thu, 17 Dec 2026 20:29:18 +0000"
@@ -31,12 +37,6 @@
    "title": "Michigan poised to extend court fees. Critics call it an unconstitutional tax",
    "link": "https://bridgemi.com/michigan-politics/michigan-poised-to-extend-court-fees-critics-call-it-an-unconstitutional-tax/",
    "published": "Thu, 17 Dec 2026 19:41:43 +0000"
-  },
-  {
-   "outlet": "Bridge Michigan",
-   "title": "Michigan lawmakers finalize public records transparency plan in late-night vote",
-   "link": "https://bridgemi.com/michigan-politics/michigan-lawmakers-finalize-public-records-transparency-plan-in-late-night-vote/",
-   "published": "Thu, 17 Dec 2026 12:16:57 +0000"
   },
   {
    "outlet": "BridgeDetroit",
@@ -76,39 +76,39 @@
   },
   {
    "outlet": "Michigan Advance",
-   "title": "School voucher program in GOP mega-bill faces federal suit 2 weeks before start date",
-   "link": "https://michiganadvance.com/2026/12/17/repub/school-voucher-program-in-gop-mega-bill-faces-federal-suit-2-weeks-before-start-date/",
-   "published": "Thu, 17 Dec 2026 21:22:03 +0000"
+   "title": "State energy regulators reject Consumers Energy Dam sale citing safety, public interest concerns",
+   "link": "https://michiganadvance.com/2026/12/17/state-energy-regulators-reject-consumers-energy-dam-sale-citing-safety-public-interest-concerns/",
+   "published": "Fri, 18 Dec 2026 00:37:02 +0000"
   },
   {
    "outlet": "Michigan Advance",
-   "title": "Population growth at historic low; 17 states and DC saw losses",
-   "link": "https://michiganadvance.com/2026/12/17/repub/population-growth-at-historic-low-17-states-and-dc-saw-losses/",
-   "published": "Thu, 17 Dec 2026 19:48:52 +0000"
+   "title": "America’s death penalty faces a new reckoning in the states",
+   "link": "https://michiganadvance.com/2026/12/17/repub/americas-death-penalty-faces-a-new-reckoning-in-the-states/",
+   "published": "Thu, 17 Dec 2026 23:56:19 +0000"
   },
   {
    "outlet": "Michigan Advance",
-   "title": "Trump Commerce secretary defends administration’s actions on Nvidia exports",
-   "link": "https://michiganadvance.com/2026/12/17/repub/trump-commerce-secretary-defends-administrations-actions-on-nvidia-exports/",
-   "published": "Thu, 17 Dec 2026 18:28:30 +0000"
+   "title": "Advance Notice for Thursday, Dec. 17",
+   "link": "https://michiganadvance.com/2026/12/17/advance-notice-for-thursday-dec-17/",
+   "published": "Thu, 17 Dec 2026 22:05:10 +0000"
   },
   {
    "outlet": "MLive",
-   "title": "Who voted against overriding Trump’s veto of Epstein Files bill? Meet the 6 lawmakers",
-   "link": "https://www.mlive.com/politics/2026/12/who-voted-against-overriding-trumps-veto-of-epstein-files-bill-meet-the-6-lawmakers.html",
-   "published": "Thu, 17 Dec 2026 21:57:21 +0000"
+   "title": "Here are scores from Jackson-area games from Thursday",
+   "link": "https://www.mlive.com/highschoolsports/2026/12/here-are-scores-from-jackson-area-games-from-thursday.html",
+   "published": "Fri, 18 Dec 2026 04:42:05 +0000"
   },
   {
    "outlet": "MLive",
-   "title": "Nordstrom Rack has the cheapest deals on Columbia snow boots, hiking boots & more shoe styles",
-   "link": "https://www.mlive.com/shopping/2026/12/nordstrom-rack-has-the-cheapest-deals-on-columbia-snow-boots-hiking-boots-more-shoe-styles.html",
-   "published": "Thu, 17 Dec 2026 21:57:00 +0000"
+   "title": "Ann Arbor-area basketball scores, highlights for Dec. 17",
+   "link": "https://www.mlive.com/highschoolsports/2026/12/ann-arbor-area-basketball-scores-highlights-for-dec-17.html",
+   "published": "Fri, 18 Dec 2026 04:05:00 +0000"
   },
   {
    "outlet": "MLive",
-   "title": "Delivery service suspends U.S. pickups until further notice",
-   "link": "https://www.mlive.com/news/2026/12/delivery-service-suspends-us-pickups-until-further-notice.html",
-   "published": "Thu, 17 Dec 2026 21:44:51 +0000"
+   "title": "Major update emerges on Texas Tech star QB Thomas Castellanos ahead of CFP",
+   "link": "https://www.mlive.com/sports/2026/12/major-update-emerges-on-texas-tech-star-qb-thomas-castellanos-ahead-of-cfp.html",
+   "published": "Fri, 18 Dec 2026 03:50:55 +0000"
   },
   {
    "outlet": "Outlier Media",
@@ -130,7 +130,7 @@
   },
   {
    "outlet": "Planet Detroit",
-   "title": "Who’s behind ‘Project Namor’? Planning chair questions secrecy around Augusta Township data center plans",
+   "title": "‘Project Namor’ data center proposed in Augusta Township covers 1 million square feet",
    "link": "https://planetdetroit.org/2026/12/project-namor-augusta-data-center-secrecy/",
    "published": "Thu, 17 Dec 2026 20:47:18 +0000"
   },
@@ -166,21 +166,21 @@
   },
   {
    "outlet": "Michigan Public (WUOM 91.7)",
+   "title": "A shipwreck discovery brings a piece of Marquette's history back to the surface",
+   "link": "https://www.michiganpublic.org/environment-climate-change/2026-12-17/a-shipwreck-discovery-brings-a-piece-of-marquettes-history-back-to-the-surface",
+   "published": "Fri, 18 Dec 2026 01:56:00 GMT"
+  },
+  {
+   "outlet": "Michigan Public (WUOM 91.7)",
+   "title": "Jake Dickert emphasizes rivalries, tradition during introduction as Michigan football coach",
+   "link": "https://www.michiganpublic.org/sports/2026-12-17/jake-dickert-press-conference-michigan",
+   "published": "Thu, 17 Dec 2026 22:44:21 GMT"
+  },
+  {
+   "outlet": "Michigan Public (WUOM 91.7)",
    "title": "Consumers Energy plans to decommission 13 hydroelectric dams after state rejects sale",
    "link": "https://www.michiganpublic.org/transportation-infrastructure/2026-12-17/consumers-energy-hydroelectric-dams-michigan",
    "published": "Thu, 17 Dec 2026 21:35:17 GMT"
-  },
-  {
-   "outlet": "Michigan Public (WUOM 91.7)",
-   "title": "Stateside: Thursday, Dec. 17, 2026",
-   "link": "https://www.michiganpublic.org/stateside/2026-12-17/stateside-thursday-dec-17-2026",
-   "published": "Thu, 17 Dec 2026 21:00:00 GMT"
-  },
-  {
-   "outlet": "Michigan Public (WUOM 91.7)",
-   "title": "Michigan faces ‘long-term population decline’ in coming years, report warns",
-   "link": "https://www.michiganpublic.org/community/2026-12-17/michigan-population-future",
-   "published": "Thu, 17 Dec 2026 19:54:22 GMT"
   }
  ]
 }
