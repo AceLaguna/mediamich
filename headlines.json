@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T05:28:25+00:00",
+ "generated": "2026-12-21T15:02:38+00:00",
  "count": 30,
  "headlines": [
   {
@@ -40,21 +40,21 @@
   },
   {
    "outlet": "BridgeDetroit",
+   "title": "Detroit said goodbye to 3 electronic music pioneers in 2026",
+   "link": "https://www.bridgedetroit.com/detroit-said-goodbye-to-3-electronic-music-pioneers-in-2026/",
+   "published": "Mon, 21 Dec 2026 13:00:00 +0000"
+  },
+  {
+   "outlet": "BridgeDetroit",
+   "title": "As allegations mount against Detroit police, oversight board faces calls for accountability",
+   "link": "https://www.bridgedetroit.com/as-allegations-mount-against-detroit-police-oversight-board-faces-calls-for-accountability/",
+   "published": "Mon, 21 Dec 2026 11:00:00 +0000"
+  },
+  {
+   "outlet": "BridgeDetroit",
    "title": "Gov. Gretchen Whitmer’s final message before leaving office is written on her portrait",
    "link": "https://www.bridgedetroit.com/gretchen-whitmer-final-message-michigan-governor/",
    "published": "Sun, 20 Dec 2026 21:09:49 +0000"
-  },
-  {
-   "outlet": "BridgeDetroit",
-   "title": "Michigan faces ‘long-term population decline’ in coming years, report warns",
-   "link": "https://www.bridgedetroit.com/michigan-faces-long-term-population-decline-in-coming-years-report-warns/",
-   "published": "Sat, 19 Dec 2026 11:00:00 +0000"
-  },
-  {
-   "outlet": "BridgeDetroit",
-   "title": "Michigan lawmakers finalize public records transparency plan in late-night vote",
-   "link": "https://www.bridgedetroit.com/michigan-lawmakers-finalize-public-records-transparency-plan-in-late-night-vote/",
-   "published": "Thu, 17 Dec 2026 14:13:33 +0000"
   },
   {
    "outlet": "Great Lakes Echo",
@@ -76,39 +76,39 @@
   },
   {
    "outlet": "Michigan Advance",
-   "title": "From AI to affordability, state attorneys general set to tackle top voter concerns",
-   "link": "https://michiganadvance.com/2026/12/20/repub/from-ai-to-affordability-state-attorneys-general-set-to-tackle-top-voter-concerns/",
-   "published": "Sun, 20 Dec 2026 12:00:24 +0000"
+   "title": "Commentary: Detroit wants protection from Chinese cars. Consumers may have other ideas",
+   "link": "https://michiganadvance.com/2026/12/21/detroit-wants-protection-from-chinese-cars-consumers-may-have-other-ideas/",
+   "published": "Mon, 21 Dec 2026 13:00:59 +0000"
   },
   {
    "outlet": "Michigan Advance",
-   "title": "How biochar could boost northern Michigan soil — and fight climate change",
-   "link": "https://michiganadvance.com/2026/12/19/how-biochar-could-boost-northern-michigan-soil-and-fight-climate-change/",
-   "published": "Sat, 19 Dec 2026 14:00:54 +0000"
+   "title": "Yousef Rabhi takes office as Ann Arbor mayor, pledges focus on affordability",
+   "link": "https://michiganadvance.com/2026/12/21/yousef-rabhi-takes-office-as-ann-arbor-mayor-pledges-focus-on-affordability/",
+   "published": "Mon, 21 Dec 2026 11:53:33 +0000"
   },
   {
    "outlet": "Michigan Advance",
-   "title": "‘Project Namor’ data center proposed in Augusta Township covers 1 million square feet",
-   "link": "https://michiganadvance.com/2026/12/19/project-namor-data-center-proposed-in-augusta-township-covers-1-million-square-feet/",
-   "published": "Sat, 19 Dec 2026 13:07:57 +0000"
+   "title": "Michigan Data Centers: The Weekly Download",
+   "link": "https://michiganadvance.com/2026/12/21/michigan-data-centers-the-weekly-download-12-14/",
+   "published": "Mon, 21 Dec 2026 11:00:41 +0000"
   },
   {
    "outlet": "MLive",
-   "title": "Frankie Valli, Four Seasons leader with enduring falsetto and ‘Jersey Boys’ inspiration, dies at 92",
-   "link": "https://www.mlive.com/news/2026/12/frankie-valli-four-seasons-leader-with-enduring-falsetto-and-jersey-boys-inspiration-dies-at-92.html",
-   "published": "Mon, 21 Dec 2026 05:16:02 +0000"
+   "title": "Michigan Forecast: Good handle on the storminess this week. Watch Torregrossa’s live weather update",
+   "link": "https://www.mlive.com/weather/2026/12/michigan-forecast-good-handle-on-the-storminess-this-week-watch-torregrossas-live-weather-update.html",
+   "published": "Mon, 21 Dec 2026 14:56:25 +0000"
   },
   {
    "outlet": "MLive",
-   "title": "What’s being said nationally after Lions sweep Vikings, join Bears atop NFC North",
-   "link": "https://www.mlive.com/lions/2026/12/whats-being-said-nationally-after-lions-sweep-vikings-join-bears-atop-nfc-north.html",
-   "published": "Mon, 21 Dec 2026 05:13:32 +0000"
+   "title": "Snow and tornadoes put Christmas travel plans at risk",
+   "link": "https://www.mlive.com/news/2026/12/snow-tornadoes-threaten-christmas-travel-across-35-states.html",
+   "published": "Mon, 21 Dec 2026 14:43:56 +0000"
   },
   {
    "outlet": "MLive",
-   "title": "Pistons fall short vs. Celtics after Tatum’s late surge",
-   "link": "https://www.mlive.com/pistons/2026/12/pistons-fall-short-vs-celtics-after-tatums-late-surge.html",
-   "published": "Mon, 21 Dec 2026 04:39:16 +0000"
+   "title": "A girl wore a shirt saying ‘Hope.’ She was among 19 killed in a boat tragedy",
+   "link": "https://www.mlive.com/news/2026/12/girl-wearing-hope-shirt-among-19-killed-in-migrant-boat-tragedy-near-italy.html",
+   "published": "Mon, 21 Dec 2026 14:39:23 +0000"
   },
   {
    "outlet": "Outlier Media",
@@ -166,6 +166,12 @@
   },
   {
    "outlet": "Michigan Public (WUOM 91.7)",
+   "title": "The best of political coverage 2026",
+   "link": "https://www.michiganpublic.org/politics-government/2026-12-21/the-best-of-political-coverage-2026",
+   "published": "Mon, 21 Dec 2026 10:00:00 GMT"
+  },
+  {
+   "outlet": "Michigan Public (WUOM 91.7)",
    "title": "Wealth tax will be new priority next term for Metro Detroit lawmaker",
    "link": "https://www.michiganpublic.org/politics-government/2026-12-18/wealth-tax-will-be-new-priority-next-term-for-metro-detroit-lawmaker",
    "published": "Fri, 18 Dec 2026 23:58:11 GMT"
@@ -175,12 +181,6 @@
    "title": "Consumers tells residents near dams there's 'very little chance' they'll be spared decommissioning",
    "link": "https://www.michiganpublic.org/transportation-infrastructure/2026-12-18/consumers-tells-residents-near-dams-theres-very-little-chance-theyll-be-spared-decommissioning",
    "published": "Fri, 18 Dec 2026 23:51:50 GMT"
-  },
-  {
-   "outlet": "Michigan Public (WUOM 91.7)",
-   "title": "How Cass Community Social Services helped a Detroit mother return to work",
-   "link": "https://www.michiganpublic.org/community/2026-12-18/cass-community-social-services-detroit",
-   "published": "Fri, 18 Dec 2026 22:20:03 GMT"
   }
  ]
 }
