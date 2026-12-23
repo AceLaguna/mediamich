@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T13:39:44+00:00",
+ "generated": "2026-12-23T22:52:45+00:00",
  "count": 30,
  "headlines": [
   {
@@ -22,6 +22,12 @@
   },
   {
    "outlet": "Bridge Michigan",
+   "title": "Michigan Legislature sets diversity records: Most women, Black and LGBTQ members",
+   "link": "https://bridgemi.com/michigan-politics/michigan-legislature-sets-diversity-records-most-women-black-and-lgbtq-members/",
+   "published": "Wed, 23 Dec 2026 17:14:00 +0000"
+  },
+  {
+   "outlet": "Bridge Michigan",
    "title": "Lawrence Tech to open high school to train next generation of engineers",
    "link": "https://bridgemi.com/michigan-education-watch/lawrence-tech-to-open-high-school-to-train-next-generation-of-engineers/",
    "published": "Wed, 23 Dec 2026 13:25:00 +0000"
@@ -31,12 +37,6 @@
    "title": "Report: Michigan utilities earn low marks for long power outages",
    "link": "https://bridgemi.com/michigan-environment-watch/report-michigan-utilities-earn-low-marks-for-long-power-outages/",
    "published": "Tue, 22 Dec 2026 22:10:35 +0000"
-  },
-  {
-   "outlet": "Bridge Michigan",
-   "title": "Benson cabinet takes shape: Who’s new, who’s returning, what to know",
-   "link": "https://bridgemi.com/michigan-politics/benson-cabinet-takes-shape-whos-new-whos-returning-what-to-know/",
-   "published": "Tue, 22 Dec 2026 21:40:55 +0000"
   },
   {
    "outlet": "BridgeDetroit",
@@ -76,39 +76,39 @@
   },
   {
    "outlet": "Michigan Advance",
-   "title": "Commentary: The name that would not let him belong",
-   "link": "https://michiganadvance.com/2026/12/23/the-name-that-would-not-let-him-belong/",
-   "published": "Wed, 23 Dec 2026 13:00:09 +0000"
+   "title": "Incoming Democratic Congress raises hopes for bipartisan immigration package",
+   "link": "https://michiganadvance.com/2026/12/23/repub/incoming-democratic-congress-raises-hopes-for-bipartisan-immigration-package/",
+   "published": "Wed, 23 Dec 2026 21:36:07 +0000"
   },
   {
    "outlet": "Michigan Advance",
-   "title": "Michigan career technical education programs see enrollment surge",
-   "link": "https://michiganadvance.com/2026/12/23/michigan-career-technical-education-programs-see-enrollment-surge/",
-   "published": "Wed, 23 Dec 2026 12:00:24 +0000"
+   "title": "Manistee River communities brace for a future without Tippy, Hodenpyl dams",
+   "link": "https://michiganadvance.com/2026/12/23/manistee-river-communities-brace-for-a-future-without-tippy-hodenpyl-dams/",
+   "published": "Wed, 23 Dec 2026 21:00:15 +0000"
   },
   {
    "outlet": "Michigan Advance",
-   "title": "Whitmer intends to sign FOIA expansion bills, others passed during marathon lame-duck session",
-   "link": "https://michiganadvance.com/2026/12/22/whitmer-intends-to-sign-foia-expansion-bills-others-passed-during-marathon-lame-duck-session/",
-   "published": "Tue, 22 Dec 2026 22:22:20 +0000"
+   "title": "Trump administration policy targeting Somali refugees blocked in federal court",
+   "link": "https://michiganadvance.com/2026/12/23/repub/trump-administration-sued-over-policy-targeting-somali-refugees/",
+   "published": "Wed, 23 Dec 2026 17:42:04 +0000"
   },
   {
    "outlet": "MLive",
-   "title": "Passengers stuck on planes for 9 hours at Seattle airport. What went wrong?",
-   "link": "https://www.mlive.com/news/2026/12/seattle-airport-passengers-stuck-on-planes-for-up-to-9-hours-what-went-wrong.html",
-   "published": "Wed, 23 Dec 2026 13:30:00 +0000"
+   "title": "How to watch the 'Harry Potter' HBO reboot: Exact release times and streaming guide",
+   "link": "https://www.mlive.com/tv/2026/12/what-time-does-the-harry-potter-hbo-reboot-come-out.html",
+   "published": "Wed, 23 Dec 2026 22:31:00 +0000"
   },
   {
    "outlet": "MLive",
-   "title": "Italian bakery famous for its cannolis saying goodbye after decades in Walled Lake",
-   "link": "https://www.mlive.com/business/2026/12/italian-bakery-famous-for-its-cannolis-saying-goodbye-after-decades-in-walled-lake.html",
-   "published": "Wed, 23 Dec 2026 13:17:00 +0000"
+   "title": "Village president once accused of sex crime blames ‘dirty politics’ for outrage",
+   "link": "https://www.mlive.com/news/grand-rapids/2026/12/village-president-once-accused-of-sex-crime-blames-dirty-politics-for-outrage.html",
+   "published": "Wed, 23 Dec 2026 22:19:48 +0000"
   },
   {
    "outlet": "MLive",
-   "title": "Covenant Christian, Unity Christian split basketball doubleheader: See photos",
-   "link": "https://www.mlive.com/highschoolsports/2026/12/covenant-christian-unity-christian-split-basketball-doubleheader-see-photos.html",
-   "published": "Wed, 23 Dec 2026 13:17:00 +0000"
+   "title": "Winter Storm Warning issued for parts of Michigan: ‘Significant travel impacts are expected’",
+   "link": "https://www.mlive.com/weather/2026/12/winter-storm-warning-issued-for-parts-of-michigan-significant-travel-impacts-are-expected.html",
+   "published": "Wed, 23 Dec 2026 21:56:27 +0000"
   },
   {
    "outlet": "Outlier Media",
@@ -130,6 +130,12 @@
   },
   {
    "outlet": "Planet Detroit",
+   "title": "Detroit’s textile makers turn landfill-bound clothing into fashion: ‘Unique sense of grit and knowledge’",
+   "link": "https://planetdetroit.org/2026/12/detroit-artists-fight-textile-waste/",
+   "published": "Wed, 23 Dec 2026 15:57:53 +0000"
+  },
+  {
+   "outlet": "Planet Detroit",
    "title": "Michigan maps how to clean up its biggest polluting factories",
    "link": "https://planetdetroit.org/2026/12/michigan-factory-decarbonization-roadmap/",
    "published": "Mon, 21 Dec 2026 23:04:56 +0000"
@@ -141,10 +147,10 @@
    "published": "Fri, 18 Dec 2026 20:51:36 +0000"
   },
   {
-   "outlet": "Planet Detroit",
-   "title": "Michigan environmental news: State denies sale of 13 Consumers Energy dams",
-   "link": "https://planetdetroit.org/2026/12/consumers-decommission-dams-sale-denied/",
-   "published": "Fri, 18 Dec 2026 16:33:00 +0000"
+   "outlet": "The 'Gander Newsroom",
+   "title": "She opened her first clinic in 1976—and she’s still fighting for abortion access",
+   "link": "https://gandernewsroom.com/news/reproductive-rights/chelian-first-abortion-clinic/",
+   "published": "Wed, 23 Dec 2026 19:15:16 +0000"
   },
   {
    "outlet": "The 'Gander Newsroom",
@@ -159,28 +165,22 @@
    "published": "Mon, 21 Dec 2026 15:57:26 +0000"
   },
   {
-   "outlet": "The 'Gander Newsroom",
-   "title": "Exclusive: Lansing’s new leaders say weed tax has ‘room for improvement’",
-   "link": "https://gandernewsroom.com/news/cannabis/michigan-weed-tax-2027/",
-   "published": "Mon, 21 Dec 2026 15:31:22 +0000"
+   "outlet": "Michigan Public (WUOM 91.7)",
+   "title": "Corruption — not just affordability — draws Michigan voters to polls",
+   "link": "https://www.michiganpublic.org/politics-government/2026-12-23/corruption-not-just-affordability-draws-michigan-voters-to-polls",
+   "published": "Wed, 23 Dec 2026 21:38:05 GMT"
   },
   {
    "outlet": "Michigan Public (WUOM 91.7)",
-   "title": "The best of Stateside 2026",
-   "link": "https://www.michiganpublic.org/section/stateside/2026-12-23/the-best-of-stateside-2026",
-   "published": "Wed, 23 Dec 2026 10:00:00 GMT"
+   "title": "Stateside: Wednesday, Dec. 23, 2026",
+   "link": "https://www.michiganpublic.org/stateside/2026-12-23/stateside-wednesday-dec-23-2026",
+   "published": "Wed, 23 Dec 2026 20:00:00 GMT"
   },
   {
    "outlet": "Michigan Public (WUOM 91.7)",
-   "title": "Is it better to buy native Christmas trees in Michigan?",
-   "link": "https://www.michiganpublic.org/environment-climate-change/2026-12-23/is-it-better-to-buy-native-christmas-trees-in-michigan",
-   "published": "Wed, 23 Dec 2026 10:00:00 GMT"
-  },
-  {
-   "outlet": "Michigan Public (WUOM 91.7)",
-   "title": "Michigan relaunches lawsuit against fossil fuel companies in state court",
-   "link": "https://www.michiganpublic.org/criminal-justice-legal-system/2026-12-22/michigan-relaunches-lawsuit-against-fossil-fuel-companies-in-state-court",
-   "published": "Wed, 23 Dec 2026 03:09:22 GMT"
+   "title": "Here are 28 things to do in Michigan this weekend, December 24-27",
+   "link": "https://www.michiganpublic.org/community/2026-12-23/here-are-28-things-to-do-in-michigan-this-weekend-december-24-27",
+   "published": "Wed, 23 Dec 2026 15:44:14 GMT"
   }
  ]
 }
