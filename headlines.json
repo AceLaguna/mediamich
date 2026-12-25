@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T13:38:23+00:00",
+ "generated": "2026-12-25T22:48:50+00:00",
  "count": 30,
  "headlines": [
   {
@@ -22,21 +22,21 @@
   },
   {
    "outlet": "Bridge Michigan",
+   "title": "Bridge Michigan News Quiz, Dec. 25: Remembering the weird, wonderful of 2026",
+   "link": "https://bridgemi.com/news-quiz/bridge-michigan-news-quiz-dec-25-remembering-the-weird-wonderful-of-2026/",
+   "published": "Fri, 25 Dec 2026 17:00:00 +0000"
+  },
+  {
+   "outlet": "Bridge Michigan",
+   "title": "Next up in Michigan health news? High costs, a thin safety net, ‘Medicare for All’",
+   "link": "https://bridgemi.com/michigan-health-watch/next-up-in-michigan-health-news-high-costs-a-thin-safety-net-medicare-for-all/",
+   "published": "Fri, 25 Dec 2026 14:00:00 +0000"
+  },
+  {
+   "outlet": "Bridge Michigan",
    "title": "Michigan encouraging residents to take a New Year’s Day hike",
    "link": "https://bridgemi.com/outdoors-life/michigan-encouraging-residents-to-take-a-new-years-day-hike/",
    "published": "Fri, 25 Dec 2026 13:30:00 +0000"
-  },
-  {
-   "outlet": "Bridge Michigan",
-   "title": "Health workers rally behind Michigan nurse charged in ICE hospital escape",
-   "link": "https://bridgemi.com/michigan-health-watch/health-workers-rally-behind-michigan-nurse-charged-in-ice-hospital-escape/",
-   "published": "Thu, 24 Dec 2026 18:00:00 +0000"
-  },
-  {
-   "outlet": "Bridge Michigan",
-   "title": "Michigan minimum wage rising to $15, years after the fight began",
-   "link": "https://bridgemi.com/michigan-politics/michigan-minimum-wage-rising-to-15-years-after-the-fight-began/",
-   "published": "Thu, 24 Dec 2026 16:45:00 +0000"
   },
   {
    "outlet": "BridgeDetroit",
@@ -94,21 +94,21 @@
   },
   {
    "outlet": "MLive",
-   "title": "An MLive reporter saved 36 cats in 2026, and you could do the same",
-   "link": "https://www.mlive.com/opinion/2026/12/an-mlive-reporter-saved-36-cats-in-2026-and-you-could-do-the-same.html",
-   "published": "Fri, 25 Dec 2026 13:30:00 +0000"
+   "title": "Woman critically injured in Christmas morning stabbing in Detroit",
+   "link": "https://www.mlive.com/news/detroit/2026/12/woman-critically-injured-in-christmas-morning-stabbing-in-detroit.html",
+   "published": "Fri, 25 Dec 2026 21:50:25 +0000"
   },
   {
    "outlet": "MLive",
-   "title": "Popular rock and pop musician dies at 70. Here’s what we know",
-   "link": "https://www.mlive.com/life/2026/12/popular-rock-and-pop-musician-dies-at-70-heres-what-we-know.html",
-   "published": "Fri, 25 Dec 2026 13:30:00 +0000"
+   "title": "Detroit Lions get a holiday gift with clinched NFL playoff berth",
+   "link": "https://www.mlive.com/lions/2026/12/detroit-lions-unwrap-holiday-gift-clinch-nfl-playoff-berth.html",
+   "published": "Fri, 25 Dec 2026 21:41:18 +0000"
   },
   {
    "outlet": "MLive",
-   "title": "NBA on Christmas Day: How to watch Knicks-Spurs ‘Dunk the Halls’ animated alt-cast for FREE",
-   "link": "https://www.mlive.com/tv/2026/12/nba-on-christmas-day-how-to-watch-knicks-spurs-dunk-the-halls-animated-alt-cast-for-free.html",
-   "published": "Fri, 25 Dec 2026 13:15:00 +0000"
+   "title": "Oakland County house fire turns deadly on Christmas",
+   "link": "https://www.mlive.com/news/detroit/2026/12/1-person-dies-in-oakland-county-house-fire-on-christmas-day.html",
+   "published": "Fri, 25 Dec 2026 20:28:04 +0000"
   },
   {
    "outlet": "Outlier Media",
@@ -166,6 +166,12 @@
   },
   {
    "outlet": "Michigan Public (WUOM 91.7)",
+   "title": "TWTS: Here's what you say about Word of the Year picks",
+   "link": "https://www.michiganpublic.org/podcast/thats-what-they-say/2026-12-25/twts-heres-what-you-say-about-word-of-the-year-picks",
+   "published": "Fri, 25 Dec 2026 21:45:00 GMT"
+  },
+  {
+   "outlet": "Michigan Public (WUOM 91.7)",
    "title": "Auchter's Art: Happy Holidays",
    "link": "https://www.michiganpublic.org/opinion/2026-12-25/auchters-art-happy-holidays",
    "published": "Fri, 25 Dec 2026 10:28:00 GMT"
@@ -175,12 +181,6 @@
    "title": "Michigan set to waive PPO fees",
    "link": "https://www.michiganpublic.org/public-safety/2026-12-24/michigan-set-to-waive-ppo-fees",
    "published": "Thu, 24 Dec 2026 22:23:31 GMT"
-  },
-  {
-   "outlet": "Michigan Public (WUOM 91.7)",
-   "title": "Michigan AG sues TikTok, alleging harm to kids",
-   "link": "https://www.michiganpublic.org/politics-government/2026-12-24/michigan-ag-sues-tiktok-alleging-harm-to-kids",
-   "published": "Thu, 24 Dec 2026 21:39:14 GMT"
   }
  ]
 }
