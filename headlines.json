@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T14:12:54+00:00",
+ "generated": "2026-12-30T23:54:55+00:00",
  "count": 30,
  "headlines": [
   {
@@ -22,6 +22,12 @@
   },
   {
    "outlet": "Bridge Michigan",
+   "title": "Michigan youth exiting foster care without critical documents like state IDs",
+   "link": "https://bridgemi.com/michigan-government/michigan-youth-exiting-foster-care-without-critical-documents-like-state-ids/",
+   "published": "Wed, 30 Dec 2026 14:30:00 +0000"
+  },
+  {
+   "outlet": "Bridge Michigan",
    "title": "Runaway donkey, Bigfoot and selling Hell: 12 stories Bridge missed in 2026",
    "link": "https://bridgemi.com/quality-life/runaway-donkey-bigfoot-and-selling-hell-12-stories-bridge-missed-in-2026/",
    "published": "Wed, 30 Dec 2026 13:15:00 +0000"
@@ -31,12 +37,6 @@
    "title": "Aging workers, a shifting workplace challenge Michigan’s Upper Peninsula",
    "link": "https://bridgemi.com/business-watch/aging-workers-a-shifting-workplace-challenge-michigans-upper-peninsula/",
    "published": "Wed, 30 Dec 2026 13:00:00 +0000"
-  },
-  {
-   "outlet": "Bridge Michigan",
-   "title": "Michigan will opt into federal tax credit scholarship program, Gov. Gretchen Whitmer says",
-   "link": "https://bridgemi.com/michigan-education-watch/gov-gretchen-whitmer-opts-michigan-into-federal-tax-credit-scholarship-program/",
-   "published": "Tue, 29 Dec 2026 20:41:00 +0000"
   },
   {
    "outlet": "BridgeDetroit",
@@ -94,21 +94,21 @@
   },
   {
    "outlet": "MLive",
-   "title": "Judge temporarily freezes tax break for $43B Oracle, OpenAI data center near Saline",
-   "link": "https://www.mlive.com/news/ann-arbor/2026/12/judge-temporarily-freezes-tax-break-for-43b-oracle-openai-data-center-near-saline.html",
-   "published": "Wed, 30 Dec 2026 14:04:42 +0000"
+   "title": "Battle Creek teen accused of firing at car from bedroom window",
+   "link": "https://www.mlive.com/news/kalamazoo/2026/12/battle-creek-teen-accused-of-firing-at-car-from-bedroom-window.html",
+   "published": "Wed, 30 Dec 2026 23:44:58 +0000"
   },
   {
    "outlet": "MLive",
-   "title": "Church attack in Mozambique leaves 34 men beheaded, 16 others still missing",
-   "link": "https://www.mlive.com/news/2026/12/34-men-found-beheaded-after-church-kidnapping-in-mozambique-16-others-missing.html",
-   "published": "Wed, 30 Dec 2026 14:00:00 +0000"
+   "title": "An extra $374 a month for surviving spouses of veterans who die from this disease",
+   "link": "https://www.mlive.com/news/2026/12/an-extra-374-a-month-for-surviving-spouses-of-veterans-who-die-from-this-disease.html",
+   "published": "Wed, 30 Dec 2026 23:19:10 +0000"
   },
   {
    "outlet": "MLive",
-   "title": "Miss Manners: Should we be buying alcohol even though we don't drink?",
-   "link": "https://www.mlive.com/advice/2026/12/miss-manners-should-we-be-buying-alcohol-even-though-we-dont-drink.html",
-   "published": "Wed, 30 Dec 2026 14:00:00 +0000"
+   "title": "Lions add OL to practice squad after Saints poach center for final 2 games",
+   "link": "https://www.mlive.com/lions/2026/12/lions-add-ol-to-practice-squad-after-saints-poach-center-for-final-2-games.html",
+   "published": "Wed, 30 Dec 2026 23:06:50 +0000"
   },
   {
    "outlet": "Outlier Media",
@@ -166,21 +166,21 @@
   },
   {
    "outlet": "Michigan Public (WUOM 91.7)",
-   "title": "Best of Morning Edition 2026",
-   "link": "https://www.michiganpublic.org/community/2026-12-30/best-of-morning-edition-2026",
-   "published": "Wed, 30 Dec 2026 10:00:00 GMT"
+   "title": "Cyberattack shuts down Wayne County court's website, communication systems",
+   "link": "https://www.michiganpublic.org/politics-government/2026-12-30/cyberattack-shuts-down-wayne-county-courts-website-communication-systems",
+   "published": "Wed, 30 Dec 2026 22:40:38 GMT"
   },
   {
    "outlet": "Michigan Public (WUOM 91.7)",
-   "title": "The Flint Sit Down strike started 90 years ago today, meanwhile the race is on to save an oral history of those who were there",
-   "link": "https://www.michiganpublic.org/transportation-infrastructure/2026-12-30/the-flint-sit-down-strike-started-90-years-ago-today-meanwhile-the-race-is-on-to-save-an-oral-history-of-those-who-were-there",
-   "published": "Wed, 30 Dec 2026 07:38:00 GMT"
+   "title": "Michigan joins rest of country with new transparency law",
+   "link": "https://www.michiganpublic.org/politics-government/2026-12-30/michigan-joins-rest-of-country-with-new-transparency-law",
+   "published": "Wed, 30 Dec 2026 21:59:25 GMT"
   },
   {
    "outlet": "Michigan Public (WUOM 91.7)",
-   "title": "Michigan Economic Development Corporation picks East Coaster for new CEO",
-   "link": "https://www.michiganpublic.org/economy/2026-12-29/michigan-economic-development-corporation-picks-east-coaster-for-new-ceo",
-   "published": "Wed, 30 Dec 2026 01:52:38 GMT"
+   "title": "Study: 40% of patients in long-term opioid treatment have difficulty finding alternatives",
+   "link": "https://www.michiganpublic.org/health/2026-12-30/study-40-of-patients-in-long-term-opioid-treatment-have-difficulty-finding-alternatives",
+   "published": "Wed, 30 Dec 2026 18:50:08 GMT"
   }
  ]
 }
